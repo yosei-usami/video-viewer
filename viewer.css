@@ -20,3 +20,14 @@ button:focus-visible, input:focus-visible { outline: 3px solid #e09b2d; outline-
 #stage.on { visibility: visible; z-index: 10; }
 #picture { background: #000; flex: none; }
 #paused { position: absolute; inset: 0; background: #fff; display: grid; place-content: center; justify-items: center; }
+ol { margin: 0 0 12px; padding-left: 1.6em; }
+body:not(.is-phone) .phone, body.is-phone .pc { display: none; }
+.is-phone { touch-action: pan-y; }
+.is-phone #stage { touch-action: none; }
+.is-phone main { padding: 20px 16px 40px; }
+.is-phone h1 { font-size: 23px; }
+.is-phone .row { flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.is-phone .row input { flex: 1 0 100%; order: -1; }
+.is-phone #cardFrame { border-radius: 0; margin: 12px 0 12px 50%; transform: translateX(-50%); }
+.is-phone #cardOk, .is-phone #soundOk, .is-phone #start { width: 100%; }
+.is-phone #paused { padding: 16px; text-align: center; }
