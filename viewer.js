@@ -42,7 +42,7 @@ function save() {
 }
 
 function tooSmall() {
-  stop("この画面では、実物の大きさで見られません", `横幅が約${Math.ceil(video.pictureWidthMm / 10) + 1} cm以上の画面（14インチ以上のパソコンやモニター）で、もう一度開いてください。`, true);
+  stop("この画面では、実物の大きさで見られません", `横幅が約${Math.ceil(video.pictureWidthMm / 10) + 1} cm以上の画面（15インチ以上のパソコンやモニター）で、もう一度開いてください。`, true);
 }
 
 // 1. カード
